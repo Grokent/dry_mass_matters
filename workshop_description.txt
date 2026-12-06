@@ -4,7 +4,7 @@ Puts the spacecraft's dry mass back into the launch-vehicle payload check and ma
 
 [h2]The problem[/h2]
 
-Vanilla mission planning asks for the spacecraft's mass and then discards it, comparing the launch vehicle's max payload against cargo only. A spacecraft whose dry mass plus cargo exceeds the LV rating can still be selected, while the fuel calculation already charges for the full mass.
+Vanilla mission planning asks for the spacecraft's mass and then discards it, comparing the launch vehicle's max payload against cargo only. A spacecraft whose dry mass plus cargo exceeds the LV rating can still be selected, while the fuel calculation already charges for the full mass. This also had the nasty effect of causing the "NEXT" button warning to tell the player they can't use a particular launch vehicle without explaining why.
 
 [h2]The fix[/h2]
 

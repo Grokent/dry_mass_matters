@@ -39,6 +39,10 @@ row's "Too low" label comes from `CheckMaximumPayload`, which does include the
 mass, but that label never disables the row or the Next button. The AI path
 also uses the correct mass check, so this was player-only.
 
+The generic **"This Launch Vehicle cannot lift this payload"** warning also
+gave no numbers, so the rejection looked arbitrary. The mod replaces it with
+the actual dry mass, cargo and lift capacity.
+
 The fuel calculation, `GetMassToCalculateFuel()`, already includes
 `SC.GetMass() * SCCount`. When the mass exceeds the rated payload, the launch
 fuel is extrapolated past the advertised full-load price, so the illegal launch
