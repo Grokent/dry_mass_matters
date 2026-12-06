@@ -1,0 +1,21 @@
+[h1]Dry Mass Matters[/h1]
+
+Puts the spacecraft's dry mass back into the launch-vehicle payload check and makes the numbers visible.
+
+[h2]The problem[/h2]
+
+Vanilla mission planning asks for the spacecraft's mass and then discards it, comparing the launch vehicle's max payload against cargo only. A spacecraft whose dry mass plus cargo exceeds the LV rating can still be selected, while the fuel calculation already charges for the full mass.
+
+[h2]The fix[/h2]
+
+[list]
+[*] A mission now requires cargo plus spacecraft dry mass (times the spacecraft count) to fit in the launch vehicle capacity (max payload times the LV count).
+[*] The spacecraft cargo line and hover card show the dry mass next to cargo and propellant capacity, matching the Spacecraft Info window.
+[*] The Next-button tooltip now gives the actual whole-tonne numbers: "Dry mass XT plus cargo YT exceeds lift capacity of ZT".
+[*] The free-capacity value in the LV selection tooltip subtracts the spacecraft dry mass.
+[*] The fuel calculation is left alone; once the mass fits, the listed full-load launch cost is accurate.
+[/list]
+
+Requires BepInEx 5. Built and tested against Solar Expanse 0.26.12.2.15.
+
+Works alongside Cyclic Launch Fix; the AI already used the full-mass check, so its behaviour is unchanged.
