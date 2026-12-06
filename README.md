@@ -130,13 +130,19 @@ Requires the .NET SDK and a Solar Expanse install containing BepInEx 5 and
 
 ## Steam Workshop
 
+Workshop page: <https://steamcommunity.com/sharedfiles/filedetails/?id=3851954522>
+
 Upload from the in-game console on the title/main-menu screen:
 
 ```
 SendToWorkshop jason.solarexpanse.drymassmatters "BepInEx;Fixes"
 ```
 
-For later updates, pass the Workshop ID as the third argument.
+For later updates, pass the Workshop ID as the third argument:
+
+```
+SendToWorkshop jason.solarexpanse.drymassmatters "BepInEx;Fixes" 3851954522
+```
 
 > **The open console swallows every mouse click.** Close it with the **X in
 > its upper-left corner** before clicking the uploader's OK button.
