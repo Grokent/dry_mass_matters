@@ -18,4 +18,6 @@ Vanilla mission planning asks for the spacecraft's mass and then discards it, co
 
 Requires BepInEx 5. Built and tested against Solar Expanse 0.26.12.2.15.
 
+Source: https://github.com/Grokent/dry_mass_matters
+
 Works alongside Cyclic Launch Fix; the AI already used the full-mass check, so its behaviour is unchanged.

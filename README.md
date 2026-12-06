@@ -163,3 +163,5 @@ compile-time references and are not redistributed here; see
 Solar Expanse and all related content are © SpaceOps. This is an unofficial,
 fan-made mod with no affiliation with or endorsement from SpaceOps. All rights
 to the game and its assets remain with them.
+
+Repository: <https://github.com/Grokent/dry_mass_matters>
